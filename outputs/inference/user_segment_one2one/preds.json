@@ -1,0 +1,21 @@
+[
+  {
+    "image": "/home/dangnam/YOLO_26/outputs/inference/user_input.jpg",
+    "output": "/home/dangnam/YOLO_26/outputs/inference/user_segment_one2one/user_input.jpg",
+    "mode": "one2one",
+    "num_detections": 1,
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "score": 0.89074,
+        "box_xyxy": [
+          74.83,
+          36.54,
+          1438.58,
+          994.95
+        ]
+      }
+    ]
+  }
+]
